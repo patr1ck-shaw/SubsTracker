@@ -122,29 +122,14 @@ function formatTimezoneDisplay(timezone = 'UTC') {
     const offset = getTimezoneOffset(timezone);
     const offsetStr = offset >= 0 ? `+${offset}` : `${offset}`;
     
-    // 时区名称映射，用于显示友好的时区名称
-    const timezoneNames = {
-      'UTC': '协调世界时',
-      'Asia/Shanghai': '中国标准时间',
-      'Asia/Hong_Kong': '香港时间',
-      'Asia/Taipei': '台北时间',
-      'Asia/Singapore': '新加坡时间',
-      'Asia/Tokyo': '日本时间',
-      'Asia/Seoul': '韩国时间',
-      'America/New_York': '美国东部时间',
-      'America/Los_Angeles': '美国太平洋时间',
-      'America/Chicago': '美国中部时间',
-      'America/Denver': '美国山地时间',
-      'Europe/London': '英国时间',
-      'Europe/Paris': '巴黎时间',
-      'Europe/Berlin': '柏林时间',
-      'Europe/Moscow': '莫斯科时间',
-      'Australia/Sydney': '悉尼时间',
-      'Australia/Melbourne': '墨尔本时间',
-      'Pacific/Auckland': '奥克兰时间'
-    };
-    
-    const timezoneName = timezoneNames[timezone] || timezone;
+    // 时区名称映射，用于显示友好的时区名称（原版注释，保留不启用）
+    // const timezoneNames = {
+    //   'UTC': '协调世界时',
+    //   'Asia/Shanghai': '中国标准时间',
+    //   ...
+    // };
+
+    const timezoneName = timezone;
     return `${timezoneName} (UTC${offsetStr})`;
   } catch (error) {
     console.error('闂傚倷绀侀幖顐ょ矓閸洖鍌ㄧ憸蹇撐ｉ幇鐗堟櫢闁绘灏欓ˇ閬嶆⒑閸濆嫮袪闁告柨绉硅棟鐟滄棃寮诲☉銏犲唨妞ゆ劑鍨规俊鍝勨攽閳藉棗鐏犳い锕佷含閸掓帡宕奸妷銉ょ炊闂佸憡娲嶉弲娆撳级椤撱垺鐓?', error);
